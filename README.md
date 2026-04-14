@@ -117,11 +117,5 @@ docker-compose up -d
 
 ---
 
-## 💡 Próximos Passos
-
-* 🔐 Implementar autenticação (JWT)
-* 📦 Melhorar tratamento de erros
-* 📊 Adicionar logs e monitoramento
-* 🚀 Deploy em ambiente cloud
 
 ---
